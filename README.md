@@ -83,7 +83,7 @@ _The structure above provides an overview; individual folders may contain additi
 1. Clone the repository:
 
 ```bash
-git clone YOUR_FRONTEND_GITHUB_REPOSITORY_URL
+git clone https://github.com/Shashank17-03/threads_frontend.git
 ```
 
 2. Navigate into the project:
