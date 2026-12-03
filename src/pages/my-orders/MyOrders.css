@@ -1,0 +1,557 @@
+.my-orders-page {
+  min-height: 80vh;
+  background-color: #f8f6f2;
+  padding: 85px 0 110px;
+  font-family: "DM Sans", sans-serif;
+  color: #292721;
+}
+
+.my-orders-container {
+  width: 86%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.my-orders-header {
+  margin-bottom: 55px;
+}
+
+.my-orders-eyebrow {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #9a8975;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.my-orders-header h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 62px;
+  font-weight: 500;
+  margin: 0 0 12px;
+  color: #302c25;
+}
+
+.my-orders-header p {
+  font-size: 16px;
+  color: #817b71;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.my-orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.my-order-card {
+  background-color: #ffffff;
+  border: 1px solid #eae5dc;
+  padding: 36px 40px;
+}
+
+.my-order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 26px;
+  border-bottom: 1px solid #eeeae3;
+}
+
+.my-order-header > div > span {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  color: #918779;
+  margin-bottom: 10px;
+}
+
+.my-order-header h3 {
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin: 0;
+  color: #302c25;
+}
+
+.my-order-status {
+  display: inline-block;
+  padding: 10px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  background-color: #f2efe9;
+  color: #716653;
+}
+
+.status-confirmed,
+.status-delivered {
+  background-color: #edf2e9;
+  color: #526746;
+}
+
+.status-shipped {
+  background-color: #edf0f4;
+  color: #53677d;
+}
+
+.status-cancelled,
+.status-payment_expired {
+  background-color: #f5ece9;
+  color: #966254;
+}
+
+.my-order-details {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 25px 0;
+  border-bottom: 1px solid #eeeae3;
+  font-size: 15px;
+  color: #817b71;
+}
+
+.my-order-details strong {
+  margin-left: auto;
+  color: #302c25;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.my-order-items {
+  padding: 12px 0;
+}
+
+.my-order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.my-order-item h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0 0 9px;
+  color: #302c25;
+}
+
+.my-order-item p {
+  font-size: 14px;
+  color: #918779;
+  margin: 0;
+}
+
+.my-order-item > span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #302c25;
+}
+
+.my-order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding-top: 24px;
+  border-top: 1px solid #eeeae3;
+  font-size: 14px;
+  color: #817b71;
+}
+
+.my-order-footer span {
+  display: block;
+  line-height: 1.8;
+}
+
+.my-orders-empty {
+  background-color: #ffffff;
+  border: 1px solid #eae5dc;
+  padding: 100px 30px;
+  text-align: center;
+}
+
+.my-orders-empty h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px;
+  font-weight: 500;
+  margin: 0 0 14px;
+  color: #302c25;
+}
+
+.my-orders-empty p {
+  font-size: 15px;
+  color: #817b71;
+  margin: 0;
+}
+
+.my-order-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 24px;
+  border-top: 1px solid #eeeae3;
+}
+
+.my-order-cancel-button {
+  padding: 13px 25px;
+  background: transparent;
+  border: 1px solid #b77b6d;
+  color: #966254;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.my-order-cancel-button:hover:not(:disabled) {
+  background-color: #966254;
+  color: #ffffff;
+}
+
+.my-order-cancel-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.my-order-confirm {
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.my-order-confirm p {
+  margin: 0;
+  font-size: 14px;
+  color: #817b71;
+  line-height: 1.7;
+}
+
+.my-order-confirm-button {
+  padding: 13px 25px;
+  background: transparent;
+  border: 1px solid #526746;
+  color: #526746;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.my-order-confirm-button:hover:not(:disabled) {
+  background-color: #526746;
+  color: #ffffff;
+}
+
+.my-order-confirm-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.my-order-cancel-error {
+  margin: 18px 0 0;
+  color: #a34f42;
+  font-size: 14px;
+  text-align: right;
+}
+
+.my-orders-message {
+  font-size: 16px;
+  color: #817b71;
+}
+
+/* =========================================
+   MY ORDERS — TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1024px) {
+  .my-orders-page {
+    padding: 70px 0 90px;
+  }
+
+  .my-orders-container {
+    width: 90%;
+  }
+
+  .my-orders-header {
+    margin-bottom: 45px;
+  }
+
+  .my-orders-header h1 {
+    font-size: 56px;
+  }
+
+  .my-order-card {
+    padding: 30px;
+  }
+
+  .my-order-details {
+    gap: 25px;
+  }
+}
+
+/* =========================================
+   MY ORDERS — MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+  .my-orders-page {
+    min-height: 80vh;
+    padding: 55px 0 75px;
+  }
+
+  .my-orders-container {
+    width: 90%;
+  }
+
+  .my-orders-header {
+    margin-bottom: 35px;
+  }
+
+  .my-orders-eyebrow {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+  }
+
+  .my-orders-header h1 {
+    font-size: 48px;
+  }
+
+  .my-orders-header p {
+    font-size: 14px;
+  }
+
+  .my-orders-list {
+    gap: 22px;
+  }
+
+  .my-order-card {
+    padding: 25px 22px;
+  }
+
+  .my-order-header {
+    align-items: flex-start;
+    gap: 15px;
+    padding-bottom: 20px;
+  }
+
+  .my-order-header h3 {
+    font-size: 16px;
+    overflow-wrap: anywhere;
+  }
+
+  .my-order-status {
+    padding: 8px 11px;
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .my-order-details {
+    flex-wrap: wrap;
+    gap: 14px 22px;
+    padding: 20px 0;
+    font-size: 13px;
+  }
+
+  .my-order-details strong {
+    width: 100%;
+    margin-left: 0;
+    font-size: 18px;
+  }
+
+  .my-order-item {
+    gap: 15px;
+    padding: 17px 0;
+  }
+
+  .my-order-item h4 {
+    font-size: 15px;
+  }
+
+  .my-order-item p {
+    font-size: 13px;
+  }
+
+  .my-order-item > span {
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .my-order-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding-top: 20px;
+    font-size: 13px;
+  }
+
+  .my-order-confirm {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .my-order-confirm p {
+    font-size: 13px;
+  }
+
+  .my-order-confirm-button,
+  .my-order-cancel-button {
+    padding: 12px 20px;
+    font-size: 12px;
+  }
+
+  .my-order-actions {
+    padding-top: 20px;
+  }
+
+  .my-order-cancel-error {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .my-orders-empty {
+    padding: 75px 20px;
+  }
+
+  .my-orders-empty h2 {
+    font-size: 36px;
+  }
+
+  .my-orders-empty p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MY ORDERS — SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .my-orders-page {
+    padding: 45px 0 60px;
+  }
+
+  .my-orders-container {
+    width: 92%;
+  }
+
+  .my-orders-header h1 {
+    font-size: 42px;
+  }
+
+  .my-orders-header p {
+    font-size: 13px;
+  }
+
+  .my-order-card {
+    padding: 21px 17px;
+  }
+
+  .my-order-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+  }
+
+  .my-order-header > div > span {
+    font-size: 10px;
+  }
+
+  .my-order-header h3 {
+    font-size: 15px;
+  }
+
+  .my-order-status {
+    font-size: 10px;
+  }
+
+  .my-order-details {
+    gap: 12px 18px;
+    font-size: 12px;
+  }
+
+  .my-order-item h4 {
+    font-size: 14px;
+  }
+
+  .my-order-item p {
+    font-size: 12px;
+  }
+
+  .my-order-item > span {
+    font-size: 13px;
+  }
+
+  .my-order-footer {
+    font-size: 12px;
+  }
+
+  .my-order-confirm-button,
+  .my-order-cancel-button {
+    width: 100%;
+    text-align: center;
+  }
+
+  .my-order-empty {
+    padding: 60px 16px;
+  }
+
+  .my-orders-empty h2 {
+    font-size: 32px;
+  }
+}
+
+/* =========================================
+   MY ORDERS — EXTRA SMALL DEVICES
+========================================= */
+
+@media (max-width: 360px) {
+  .my-orders-container {
+    width: 94%;
+  }
+
+  .my-orders-header h1 {
+    font-size: 37px;
+  }
+
+  .my-order-card {
+    padding: 18px 14px;
+  }
+
+  .my-order-details {
+    gap: 10px;
+  }
+
+  .my-order-item {
+    gap: 10px;
+  }
+
+  .my-order-item h4 {
+    font-size: 13px;
+  }
+
+  .my-order-item > span {
+    font-size: 12px;
+  }
+
+  .my-orders-empty h2 {
+    font-size: 29px;
+  }
+}

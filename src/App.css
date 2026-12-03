@@ -1,0 +1,42 @@
+/* =========================================
+   THREADS — HOMEPAGE
+========================================= */
+
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-background);
+}
+
+/* Hero banner */
+.hero-banner-wrapper {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(620px, calc(100vh - 40px), 850px);
+  min-height: 620px;
+  overflow: hidden;
+
+  background-image: url("./assets/images/hero-banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Subtle cinematic overlay */
+.hero-banner-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background: linear-gradient(
+    90deg,
+    rgba(35, 29, 23, 0.38) 0%,
+    rgba(35, 29, 23, 0.22) 45%,
+    rgba(35, 29, 23, 0.06) 100%
+  );
+}

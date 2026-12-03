@@ -1,0 +1,1222 @@
+/* ========================================
+   ADMIN PRODUCTS PAGE
+======================================== */
+
+/* ----------------------------------------
+   1. PAGE LAYOUT & HEADING
+---------------------------------------- */
+
+.admin-products-page {
+  width: 100%;
+  min-width: 0;
+}
+
+.admin-products-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.admin-products-heading h1 {
+  margin: 0 0 6px;
+  color: var(--admin-text);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: -0.4px;
+}
+
+.admin-products-heading p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.admin-section-label {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--admin-brown);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Add Product Button */
+
+.admin-add-product-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 21px;
+  border: none;
+  border-radius: 4px;
+  background: var(--admin-sidebar);
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  opacity: 1;
+  transition: background 0.2s ease;
+}
+
+.admin-add-product-btn:hover {
+  background: var(--admin-brown);
+}
+
+.admin-add-product-btn span {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* ----------------------------------------
+   2. PRODUCT SUMMARY CARDS
+---------------------------------------- */
+
+.admin-products-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+  background: transparent;
+}
+
+.admin-product-summary-card {
+  min-height: 112px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 24px;
+  border: 1px solid var(--admin-border);
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: var(--admin-text);
+}
+
+.admin-product-summary-card span {
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.admin-product-summary-card strong {
+  color: var(--admin-text);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* ----------------------------------------
+   3. PRODUCT TABLE SECTION
+---------------------------------------- */
+
+.admin-products-table-section {
+  overflow: hidden;
+  border: 1px solid var(--admin-border);
+  border-radius: 5px;
+  background: #fff;
+}
+
+/* Table Heading */
+
+.admin-products-table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 23px 25px;
+  border-bottom: 1px solid var(--admin-border);
+}
+
+.admin-products-table-heading h2 {
+  margin: 0 0 5px;
+  color: var(--admin-text);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.admin-products-table-heading span {
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+}
+
+.admin-products-table-heading .admin-products-count {
+  padding: 7px 12px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  color: var(--admin-text);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* ----------------------------------------
+   4. PRODUCT SEARCH
+---------------------------------------- */
+
+.admin-products-search {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 24px 25px;
+}
+
+.admin-products-search-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 440px;
+  min-height: 44px;
+  padding: 0 13px;
+  box-sizing: border-box;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  background: #fff;
+  transition: border-color 0.2s ease;
+}
+
+.admin-products-search-input:focus-within {
+  border-color: var(--admin-brown);
+}
+
+.admin-search-icon {
+  color: var(--admin-brown);
+  font-size: 22px;
+  line-height: 1;
+}
+
+.admin-products-search-input input {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
+
+.admin-products-search-input input::placeholder {
+  color: #aaa197;
+}
+
+.admin-products-search-input input::-webkit-search-cancel-button {
+  display: none;
+}
+
+/* Search Clear Button */
+
+.admin-search-clear {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--admin-muted);
+  font-size: 21px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.admin-search-clear:hover {
+  color: var(--admin-text);
+}
+
+/* Search Hint */
+
+.admin-search-hint {
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+}
+
+/* ----------------------------------------
+   5. PRODUCT TABLE
+---------------------------------------- */
+
+.admin-products-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.admin-products-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-family: "DM Sans", sans-serif;
+}
+
+.admin-products-table thead {
+  background: #faf9f6;
+}
+
+.admin-products-table th {
+  padding: 15px 20px;
+  color: var(--admin-muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.admin-products-table td {
+  padding: 17px 20px;
+  border-top: 1px solid #f0ede8;
+  color: var(--admin-text);
+  font-size: 12px;
+  font-weight: 400;
+  vertical-align: middle;
+}
+
+.admin-products-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.admin-products-table tbody tr:hover {
+  background: #fcfbf9;
+}
+
+/* Product Information */
+
+.admin-product-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 220px;
+}
+
+.admin-product-info img,
+.admin-product-image-placeholder {
+  width: 54px;
+  height: 64px;
+  flex-shrink: 0;
+  border-radius: 3px;
+  object-fit: cover;
+  background: #f2efe9;
+}
+
+.admin-product-image-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--admin-muted);
+  font-size: 9px;
+}
+
+.admin-product-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.admin-product-details strong {
+  color: var(--admin-text);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-product-details span {
+  color: var(--admin-muted);
+  font-size: 10px;
+}
+
+.admin-product-category {
+  color: #6f665d;
+  font-size: 11px;
+}
+
+.admin-product-price {
+  font-size: 12px !important;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ----------------------------------------
+   6. PRODUCT STATUS
+---------------------------------------- */
+
+.admin-product-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 10px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.admin-product-status.active {
+  background: #edf4ed;
+  color: #547454;
+}
+
+.admin-product-status.inactive {
+  background: #f5eeee;
+  color: #9a6660;
+}
+
+.admin-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* Status Action Buttons */
+
+.admin-product-status-btn {
+  min-width: 91px;
+  padding: 8px 11px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  background: transparent;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-product-status-btn.deactivate {
+  color: #956b62;
+}
+
+.admin-product-status-btn.deactivate:hover {
+  border-color: #956b62;
+  background: #f8f1ef;
+}
+
+.admin-product-status-btn.activate {
+  color: #547454;
+}
+
+.admin-product-status-btn.activate:hover {
+  border-color: #547454;
+  background: #edf4ed;
+}
+
+/* ----------------------------------------
+   7. PRODUCT ACTIONS
+---------------------------------------- */
+
+.admin-product-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  min-width: 245px;
+}
+
+.admin-product-action-btn {
+  min-width: 58px;
+  padding: 8px 10px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  background: transparent;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-product-action-btn.edit {
+  color: var(--admin-brown);
+}
+
+.admin-product-action-btn.edit:hover:not(:disabled) {
+  border-color: var(--admin-brown);
+  background: #f7f3ed;
+}
+
+.admin-product-action-btn.delete {
+  color: #95645c;
+}
+
+.admin-product-action-btn.delete:hover:not(:disabled) {
+  border-color: #95645c;
+  background: #faf2f0;
+}
+
+.admin-product-action-btn:disabled,
+.admin-product-status-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* ----------------------------------------
+   8. LOADING, EMPTY & ERROR STATES
+---------------------------------------- */
+
+/* Loading and Empty States */
+
+.admin-products-message {
+  min-height: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 30px;
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  text-align: center;
+}
+
+.admin-products-message h3 {
+  margin: 0;
+  color: var(--admin-text);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+.admin-products-message p {
+  margin: 0;
+  font-size: 12px;
+}
+
+/* Loading Spinner */
+
+.admin-products-loader {
+  width: 25px;
+  height: 25px;
+  border: 2px solid var(--admin-border);
+  border-top-color: var(--admin-brown);
+  border-radius: 50%;
+  animation: adminProductsSpin 0.8s linear infinite;
+}
+
+@keyframes adminProductsSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Error State */
+
+.admin-products-error {
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 25px;
+  color: #9a5f58;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  text-align: center;
+}
+
+.admin-products-error p {
+  margin: 0;
+}
+
+.admin-products-error button {
+  padding: 9px 17px;
+  border: none;
+  border-radius: 3px;
+  background: var(--admin-sidebar);
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+/* ----------------------------------------
+   9. PRODUCT PAGINATION
+---------------------------------------- */
+
+.admin-products-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 17px 22px;
+  border-top: 1px solid var(--admin-border);
+}
+
+.admin-products-pagination > span {
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+}
+
+.admin-products-pagination > div {
+  display: flex;
+  gap: 8px;
+}
+
+.admin-products-pagination button {
+  min-width: 82px;
+  padding: 9px 13px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-products-pagination button:not(:disabled):hover {
+  border-color: var(--admin-brown);
+  background: #f7f5f0;
+}
+
+.admin-products-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   ADD PRODUCT MODAL
+======================================== */
+
+/* ----------------------------------------
+   10. MODAL LAYOUT & HEADER
+---------------------------------------- */
+
+.admin-product-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(35, 29, 25, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.admin-product-modal {
+  width: 100%;
+  max-width: 590px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid var(--admin-border);
+  border-radius: 5px;
+  background: #fff;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+}
+
+.admin-product-modal-expanded {
+  max-width: 760px;
+}
+
+.admin-product-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 27px 30px 23px;
+  border-bottom: 1px solid var(--admin-border);
+}
+
+.admin-product-modal-header > div > span {
+  color: var(--admin-brown);
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.admin-product-modal-header h2 {
+  margin: 8px 0 5px;
+  color: var(--admin-text);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.admin-product-modal-header p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+}
+
+/* Modal Close Button */
+
+.admin-product-modal-close {
+  width: 31px;
+  height: 31px;
+  flex-shrink: 0;
+  border: 1px solid var(--admin-border);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--admin-text);
+  font-size: 21px;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-product-modal-close:hover:not(:disabled) {
+  border-color: var(--admin-brown);
+  background: #f7f5f0;
+}
+
+.admin-product-modal-close:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ----------------------------------------
+   11. PRODUCT FORM
+---------------------------------------- */
+
+.admin-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  padding: 26px 30px 30px;
+}
+
+.admin-product-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.admin-product-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-product-form-field label {
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Form Inputs */
+
+.admin-product-form-field input,
+.admin-product-form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 13px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  outline: none;
+  background: #fff;
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  transition: border-color 0.2s ease;
+}
+
+.admin-product-form-field input {
+  min-height: 42px;
+}
+
+.admin-product-form-field textarea {
+  min-height: 95px;
+  resize: vertical;
+  line-height: 1.6;
+}
+
+.admin-product-form-field input::placeholder,
+.admin-product-form-field textarea::placeholder {
+  color: #b3aca4;
+}
+
+.admin-product-form-field input:focus,
+.admin-product-form-field textarea:focus {
+  border-color: var(--admin-brown);
+}
+
+/* Form Hints and Errors */
+
+.admin-product-form-hint {
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+}
+
+.admin-product-form-error {
+  padding: 12px 14px;
+  border: 1px solid #ead4d0;
+  border-radius: 3px;
+  background: #faf2f0;
+  color: #95645c;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ----------------------------------------
+   12. PRODUCT FORM ACTIONS
+---------------------------------------- */
+
+.admin-product-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 18px;
+  border-top: 1px solid var(--admin-border);
+}
+
+.admin-product-cancel-btn,
+.admin-product-save-btn {
+  min-width: 115px;
+  min-height: 40px;
+  padding: 0 17px;
+  border-radius: 3px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-product-cancel-btn {
+  border: 1px solid var(--admin-border);
+  background: #fff;
+  color: var(--admin-text);
+}
+
+.admin-product-cancel-btn:hover:not(:disabled) {
+  background: #f7f5f0;
+  border-color: var(--admin-brown);
+}
+
+.admin-product-save-btn {
+  border: 1px solid var(--admin-sidebar);
+  background: var(--admin-sidebar);
+  color: #fff;
+}
+
+.admin-product-save-btn:hover:not(:disabled) {
+  border-color: var(--admin-brown);
+  background: var(--admin-brown);
+}
+
+.admin-product-cancel-btn:disabled,
+.admin-product-save-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   PRODUCT IMAGE UPLOAD
+======================================== */
+
+/* ----------------------------------------
+   13. IMAGE UPLOAD AREA
+---------------------------------------- */
+
+.admin-product-upload-area {
+  position: relative;
+  min-height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--admin-border);
+  border-radius: 4px;
+  background: #faf9f6;
+}
+
+.admin-product-upload-label {
+  width: 100%;
+  min-height: 170px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.admin-product-upload-icon {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--admin-border);
+  border-radius: 50%;
+  color: var(--admin-brown);
+  font-size: 25px;
+  font-weight: 300;
+}
+
+.admin-product-upload-label strong {
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-product-upload-label > span:last-child {
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+}
+
+.admin-product-file-input {
+  display: none !important;
+}
+
+/* Image Preview */
+
+.admin-product-image-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+}
+
+.admin-product-image-preview img {
+  width: 115px;
+  height: 135px;
+  border-radius: 3px;
+  object-fit: cover;
+  background: #f2efe9;
+}
+
+.admin-product-image-preview button,
+.admin-product-change-image {
+  padding: 7px 11px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.admin-product-change-image {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+}
+
+.admin-product-upload-label:hover .admin-product-upload-icon {
+  border-color: var(--admin-brown);
+}
+
+/* ========================================
+   SIZE AND INVENTORY MANAGEMENT
+======================================== */
+
+/* ----------------------------------------
+   14. PRODUCT VARIANTS SECTION
+---------------------------------------- */
+
+.admin-product-variants-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--admin-border);
+  border-radius: 4px;
+  background: #fcfbf9;
+}
+
+.admin-product-variants-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.admin-product-variants-heading h3 {
+  margin: 0 0 5px;
+  color: var(--admin-text);
+  font-family: "Cormorant Garamond", serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.admin-product-variants-heading p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+}
+
+.admin-product-variants-heading button {
+  flex-shrink: 0;
+  padding: 9px 13px;
+  border: 1px solid var(--admin-sidebar);
+  border-radius: 3px;
+  background: var(--admin-sidebar);
+  color: #fff;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-product-variants-heading button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Variant List */
+
+.admin-product-variant-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-product-variant-row {
+  display: grid;
+  grid-template-columns: 0.8fr 1.3fr 0.9fr 0.9fr 25px;
+  align-items: end;
+  gap: 10px;
+  padding: 13px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  background: #fff;
+}
+
+.admin-product-variant-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.admin-product-variant-field label {
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.admin-product-variant-field input {
+  width: 100%;
+  min-width: 0;
+  height: 37px;
+  box-sizing: border-box;
+  padding: 0 9px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  outline: none;
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+}
+
+.admin-product-variant-field input:focus {
+  border-color: var(--admin-brown);
+}
+
+/* Remove Variant Button */
+
+.admin-product-remove-variant {
+  width: 25px;
+  height: 30px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  background: #fff;
+  color: #956b62;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.admin-product-remove-variant:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   PRODUCT INVENTORY & FORM CONTROLS
+======================================== */
+
+/* ----------------------------------------
+   15. EDIT PRODUCT INVENTORY NOTICE
+---------------------------------------- */
+
+.admin-product-edit-inventory-note {
+  padding: 16px 18px;
+  border: 1px solid var(--admin-border);
+  border-radius: 4px;
+  background: #faf9f6;
+}
+
+.admin-product-edit-inventory-note strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.admin-product-edit-inventory-note p {
+  margin: 0;
+  color: var(--admin-muted);
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Disabled Form Controls */
+
+.admin-product-form-field input:disabled,
+.admin-product-form-field textarea:disabled {
+  background: #f7f5f0;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Category Dropdown */
+
+.admin-product-form-field select {
+  width: 100%;
+  min-height: 42px;
+  box-sizing: border-box;
+  padding: 0 13px;
+  border: 1px solid var(--admin-border);
+  border-radius: 3px;
+  outline: none;
+  background: #fff;
+  color: var(--admin-text);
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+
+.admin-product-form-field select:focus {
+  border-color: var(--admin-brown);
+}
+
+.admin-product-form-field select:disabled {
+  background: #f7f5f0;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ========================================
+   RESPONSIVE STYLES
+======================================== */
+
+/* ----------------------------------------
+   16. SEARCH RESPONSIVENESS
+---------------------------------------- */
+
+@media (max-width: 600px) {
+  .admin-products-search {
+    margin: 20px 16px;
+  }
+
+  .admin-products-search-input {
+    max-width: 100%;
+  }
+}
+
+/* ----------------------------------------
+   17. PRODUCT MODAL RESPONSIVENESS
+---------------------------------------- */
+
+@media (max-width: 650px) {
+  .admin-product-modal-overlay {
+    align-items: flex-start;
+    padding: 12px;
+    overflow-y: auto;
+  }
+
+  .admin-product-modal-expanded {
+    max-height: none;
+    margin: auto 0;
+  }
+
+  .admin-product-modal-header {
+    padding: 22px 19px;
+  }
+
+  .admin-product-form {
+    padding: 20px 19px;
+  }
+
+  .admin-product-variant-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .admin-product-remove-variant {
+    grid-column: 2;
+    justify-self: end;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-product-form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-product-variants-section {
+    padding: 14px;
+  }
+
+  .admin-product-variants-heading {
+    align-items: flex-start;
+  }
+
+  .admin-product-variants-heading h3 {
+    font-size: 20px;
+  }
+
+  .admin-product-form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .admin-product-cancel-btn,
+  .admin-product-save-btn {
+    width: 100%;
+  }
+}
+
+/* ----------------------------------------
+   18. PRODUCT ACTION RESPONSIVENESS
+---------------------------------------- */
+
+@media (max-width: 900px) {
+  .admin-product-actions {
+    min-width: 220px;
+  }
+}
+
+@media (max-width: 650px) {
+  .admin-product-actions {
+    min-width: 210px;
+  }
+
+  .admin-product-action-btn,
+  .admin-product-status-btn {
+    padding: 8px 9px;
+  }
+}

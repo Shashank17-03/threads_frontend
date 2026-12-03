@@ -1,0 +1,164 @@
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #c4a789;
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 450ms cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 450ms;
+}
+
+.preloader-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateY(0);
+  transition:
+    transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 350ms ease;
+}
+
+.preloader-logo {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preloader-image {
+  width: 155px;
+  height: 155px;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+  animation: logoReveal 0.8s ease-out forwards;
+}
+
+.thread-ring {
+  position: absolute;
+  inset: 5px;
+  border: 2px dashed #a99175;
+  border-radius: 50%;
+  animation: threadDraw 2s ease-in-out infinite;
+}
+
+.preloader-loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.preloader-loading > span {
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  color: #5d4938;
+}
+
+.loading-dots {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.loading-dots span {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #80664e;
+  animation: loadingDots 1.2s ease-in-out infinite;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+.preloader-progress {
+  width: 130px;
+  height: 2px;
+  margin-top: 23px;
+  background-color: #d2c1ac;
+  overflow: hidden;
+}
+
+.preloader-progress-bar {
+  width: 100%;
+  height: 100%;
+  background-color: #80664e;
+  transform: scaleX(0);
+  transform-origin: left;
+  animation: progressFill 1.2s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+
+.preloader.is-exiting {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.preloader.is-exiting .preloader-content {
+  opacity: 0;
+  transform: translateY(-12px) scale(0.96);
+}
+
+@keyframes threadDraw {
+  0% {
+    transform: rotate(0deg) scale(0.85);
+    opacity: 0;
+  }
+
+  50% {
+    transform: rotate(180deg) scale(1);
+    opacity: 1;
+  }
+
+  100% {
+    transform: rotate(360deg) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes logoReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes loadingDots {
+  0%,
+  60%,
+  100% {
+    opacity: 0.25;
+    transform: translateY(0);
+  }
+
+  30% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes progressFill {
+  to {
+    transform: scaleX(1);
+  }
+}

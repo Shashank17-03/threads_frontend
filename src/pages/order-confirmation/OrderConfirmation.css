@@ -1,0 +1,162 @@
+.order-confirmation-page {
+  min-height: 80vh;
+  padding: 90px 7%;
+  background: #f8f6f2;
+  color: #292722;
+  font-family: "DM Sans", sans-serif;
+}
+
+.order-confirmation-content {
+  max-width: 760px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.order-confirmation-eyebrow {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #927d62;
+}
+
+.order-success-icon {
+  width: 58px;
+  height: 58px;
+  margin: 32px auto 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #927d62;
+  border-radius: 50%;
+  color: #927d62;
+  font-size: 28px;
+}
+
+.order-confirmation-content h1,
+.order-confirmation-empty h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 48px;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.order-confirmation-message {
+  color: #77736b;
+  font-size: 14px;
+  margin-bottom: 42px;
+}
+
+.order-confirmation-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: #e8e3da;
+  border: 1px solid #e8e3da;
+  margin-bottom: 42px;
+}
+
+.order-confirmation-details div {
+  background: #fff;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.order-confirmation-details span {
+  font-size: 11px;
+  color: #888177;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.order-confirmation-details strong {
+  font-size: 14px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.order-confirmation-items {
+  text-align: left;
+  background: #fff;
+  padding: 30px;
+  border: 1px solid #e8e3da;
+}
+
+.order-confirmation-items h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 29px;
+  font-weight: 500;
+  margin: 0 0 24px;
+}
+
+.order-confirmation-items article {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 0;
+  border-bottom: 1px solid #eeeae3;
+}
+
+.order-confirmation-items article h3 {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0 0 8px;
+}
+
+.order-confirmation-items article p {
+  color: #888177;
+  font-size: 12px;
+  margin: 4px 0;
+}
+
+.order-confirmation-items article strong {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.order-confirmation-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  font-size: 14px;
+}
+
+.order-confirmation-total strong {
+  font-size: 19px;
+  font-weight: 600;
+}
+
+.order-confirmation-button,
+.order-confirmation-empty button {
+  margin-top: 32px;
+  padding: 17px 35px;
+  background: #292722;
+  color: #fff;
+  border: 1px solid #292722;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.order-confirmation-button:hover,
+.order-confirmation-empty button:hover {
+  background: transparent;
+  color: #292722;
+}
+
+.order-confirmation-empty {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.order-confirmation-empty p {
+  color: #77736b;
+  font-size: 14px;
+}

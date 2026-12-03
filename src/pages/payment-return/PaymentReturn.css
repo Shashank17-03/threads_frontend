@@ -1,0 +1,408 @@
+.payment-return-page {
+  min-height: 80vh;
+  padding: 90px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: #f8f6f1;
+}
+
+.payment-return-content {
+  width: 100%;
+  max-width: 680px;
+  padding: 55px 60px;
+  background-color: #ffffff;
+  text-align: center;
+  border: 1px solid #e9e4da;
+}
+
+.payment-return-eyebrow {
+  display: block;
+  margin-bottom: 30px;
+  color: #9b8060;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.payment-return-result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.payment-return-icon {
+  width: 58px;
+  height: 58px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background-color: #e9eee5;
+  color: #526b48;
+  font-family: "DM Sans", sans-serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.payment-return-warning {
+  background-color: #f3e9df;
+  color: #9a6740;
+}
+
+.payment-return-pending {
+  background-color: #eee9df;
+  color: #947b58;
+  font-size: 23px;
+  letter-spacing: 2px;
+}
+
+.payment-return-content h1 {
+  margin: 0 0 15px;
+  color: #302a23;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 42px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.payment-return-content > p,
+.payment-return-result > p {
+  max-width: 470px;
+  margin: 0 auto;
+  color: #777168;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.payment-return-loader {
+  width: 38px;
+  height: 38px;
+  margin: 10px auto 30px;
+  border: 2px solid #e8e1d6;
+  border-top-color: #947b58;
+  border-radius: 50%;
+  animation: payment-spin 0.8s linear infinite;
+}
+
+@keyframes payment-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.payment-return-button,
+.payment-return-secondary-button {
+  min-height: 48px;
+  padding: 0 28px;
+  border: 1px solid #40382f;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.payment-return-button {
+  margin-top: 28px;
+  background-color: #40382f;
+  color: #ffffff;
+}
+
+.payment-return-button:hover {
+  background-color: #947b58;
+  border-color: #947b58;
+}
+
+.payment-return-secondary-button {
+  margin-top: 35px;
+  background-color: transparent;
+  color: #40382f;
+}
+
+.payment-return-secondary-button:hover {
+  background-color: #40382f;
+  color: #ffffff;
+}
+
+.payment-return-summary {
+  margin-top: 40px;
+  padding: 25px;
+  border: 1px solid #e9e4da;
+  text-align: left;
+}
+
+.payment-return-detail {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eeeae3;
+}
+
+.payment-return-detail span,
+.payment-return-detail strong {
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+}
+
+.payment-return-detail span {
+  color: #888076;
+}
+
+.payment-return-detail strong {
+  color: #40382f;
+  font-weight: 600;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.payment-return-items {
+  margin-top: 25px;
+}
+
+.payment-return-items h2 {
+  margin: 0 0 20px;
+  color: #40382f;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.payment-return-items article {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 0;
+  border-bottom: 1px solid #eeeae3;
+}
+
+.payment-return-items article h3 {
+  margin: 0 0 7px;
+  color: #40382f;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.payment-return-items article p {
+  margin: 4px 0;
+  color: #888076;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+}
+
+.payment-return-items article > strong {
+  color: #40382f;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.payment-return-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-top: 22px;
+}
+
+.payment-return-total span {
+  color: #777168;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+}
+
+.payment-return-total strong {
+  color: #40382f;
+  font-family: "DM Sans", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* =========================================
+   PAYMENT RETURN — TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+  .payment-return-page {
+    min-height: 80vh;
+    padding: 65px 22px;
+  }
+
+  .payment-return-content {
+    max-width: 600px;
+    padding: 45px 35px;
+  }
+
+  .payment-return-content h1 {
+    font-size: 38px;
+  }
+
+  .payment-return-summary {
+    margin-top: 32px;
+    padding: 22px;
+  }
+
+  .payment-return-items h2 {
+    font-size: 25px;
+  }
+}
+
+/* =========================================
+   PAYMENT RETURN — MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .payment-return-page {
+    min-height: 75vh;
+    padding: 45px 16px;
+  }
+
+  .payment-return-content {
+    padding: 38px 20px;
+  }
+
+  .payment-return-eyebrow {
+    margin-bottom: 24px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .payment-return-icon {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+
+  .payment-return-content h1 {
+    font-size: 34px;
+    line-height: 1.12;
+  }
+
+  .payment-return-content > p,
+  .payment-return-result > p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .payment-return-loader {
+    width: 34px;
+    height: 34px;
+  }
+
+  .payment-return-button,
+  .payment-return-secondary-button {
+    width: 100%;
+    min-height: 46px;
+    padding: 0 15px;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+  }
+
+  .payment-return-button {
+    margin-top: 24px;
+  }
+
+  .payment-return-secondary-button {
+    margin-top: 25px;
+  }
+
+  .payment-return-summary {
+    margin-top: 30px;
+    padding: 17px 15px;
+  }
+
+  .payment-return-detail {
+    gap: 10px;
+    padding: 12px 0;
+  }
+
+  .payment-return-detail span,
+  .payment-return-detail strong {
+    font-size: 10px;
+  }
+
+  .payment-return-items {
+    margin-top: 22px;
+  }
+
+  .payment-return-items h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+  }
+
+  .payment-return-items article {
+    gap: 12px;
+    padding: 14px 0;
+  }
+
+  .payment-return-items article h3 {
+    font-size: 11px;
+  }
+
+  .payment-return-items article p {
+    font-size: 9px;
+  }
+
+  .payment-return-items article > strong {
+    font-size: 11px;
+  }
+
+  .payment-return-total {
+    padding-top: 18px;
+    gap: 10px;
+  }
+
+  .payment-return-total span {
+    font-size: 11px;
+  }
+
+  .payment-return-total strong {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   PAYMENT RETURN — EXTRA SMALL DEVICES
+========================================= */
+
+@media (max-width: 360px) {
+  .payment-return-page {
+    padding: 35px 12px;
+  }
+
+  .payment-return-content {
+    padding: 32px 15px;
+  }
+
+  .payment-return-content h1 {
+    font-size: 30px;
+  }
+
+  .payment-return-summary {
+    padding: 14px 12px;
+  }
+
+  .payment-return-detail span,
+  .payment-return-detail strong {
+    font-size: 9px;
+  }
+
+  .payment-return-items article {
+    gap: 8px;
+  }
+
+  .payment-return-items article h3 {
+    font-size: 10px;
+  }
+
+  .payment-return-items article > strong {
+    font-size: 10px;
+  }
+}

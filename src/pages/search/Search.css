@@ -1,0 +1,475 @@
+/* =========================================
+   THREADS — SEARCH PAGE
+========================================= */
+
+.search-page {
+  min-height: 100vh;
+  padding: 85px 8% 100px;
+  box-sizing: border-box;
+  background: #f7f3ec;
+  color: #4b311a;
+}
+
+/* =========================================
+   SEARCH HEADER
+========================================= */
+
+.search-header {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.search-eyebrow {
+  display: block;
+  margin-bottom: 19px;
+  color: #9b7b5d;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 3px;
+}
+
+.search-header h1 {
+  margin: 0;
+  color: #4b311a;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 55px;
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: 1px;
+}
+
+.search-header p {
+  max-width: 570px;
+  margin: 19px auto 0;
+  color: #766554;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+/* =========================================
+   SEARCH INPUT
+========================================= */
+
+.search-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  width: 100%;
+  max-width: 650px;
+  margin: 42px auto 0;
+  padding: 0 18px;
+  box-sizing: border-box;
+  border-bottom: 1px solid #bca58d;
+  transition: border-color 0.35s ease;
+}
+
+.search-input-wrapper:focus-within {
+  border-color: #4b311a;
+}
+
+.search-icon {
+  color: #9b7b5d;
+  font-size: 29px;
+  line-height: 1;
+}
+
+.search-input-wrapper input {
+  flex: 1;
+  min-width: 0;
+  padding: 17px 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #4b311a;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+}
+
+.search-input-wrapper input::placeholder {
+  color: #a3917e;
+}
+
+.search-input-wrapper input::-webkit-search-cancel-button {
+  display: none;
+}
+
+.search-clear-button {
+  padding: 8px 0;
+  border: none;
+  background: transparent;
+  color: #9b7b5d;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.search-clear-button:hover {
+  color: #4b311a;
+}
+
+/* =========================================
+   SEARCH RESULTS
+========================================= */
+
+.search-results {
+  width: 100%;
+  min-height: 380px;
+  margin-top: 65px;
+  box-sizing: border-box;
+}
+
+.search-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 27px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #dfd3c3;
+}
+
+.search-results-heading > span {
+  color: #9b7b5d;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.search-results-heading p {
+  margin: 0;
+  color: #887563;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  letter-spacing: 0.7px;
+}
+
+/* =========================================
+   SEARCH PRODUCT GRID
+========================================= */
+
+.search-products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 25px;
+  row-gap: 38px;
+}
+
+/* =========================================
+   INITIAL AND EMPTY STATES
+========================================= */
+
+.search-initial-state,
+.search-empty-state {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.search-initial-state > span,
+.search-empty-state > span {
+  margin-bottom: 18px;
+  color: #9b7b5d;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.search-initial-state h2,
+.search-empty-state h2 {
+  margin: 0;
+  color: #4b311a;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 43px;
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+.search-initial-state p,
+.search-empty-state p {
+  max-width: 450px;
+  margin: 16px auto 0;
+  color: #766554;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+/* =========================================
+   LOADING STATE
+========================================= */
+
+.search-loading {
+  min-height: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.search-spinner {
+  width: 25px;
+  height: 25px;
+  border: 1px solid #e2d6c7;
+  border-top-color: #9b7b5d;
+  border-radius: 50%;
+  animation: searchSpin 0.8s linear infinite;
+}
+
+@keyframes searchSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.search-loading p {
+  margin: 0;
+  color: #887563;
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   SEARCH — TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1024px) {
+  .search-page {
+    padding: 70px 5% 85px;
+  }
+
+  .search-products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 20px;
+    row-gap: 32px;
+  }
+
+  .search-results {
+    margin-top: 55px;
+  }
+}
+
+/* =========================================
+   SEARCH — MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+  .search-page {
+    min-height: 100vh;
+    padding: 60px 5% 75px;
+  }
+
+  .search-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    margin-bottom: 15px;
+  }
+
+  .search-header h1 {
+    font-size: 46px;
+  }
+
+  .search-header p {
+    max-width: 500px;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 15px;
+  }
+
+  .search-input-wrapper {
+    max-width: 550px;
+    margin-top: 32px;
+    padding: 0 12px;
+    gap: 13px;
+  }
+
+  .search-icon {
+    font-size: 25px;
+  }
+
+  .search-input-wrapper input {
+    padding: 15px 0;
+    font-size: 12px;
+  }
+
+  .search-results {
+    min-height: 320px;
+    margin-top: 48px;
+  }
+
+  .search-results-heading {
+    margin-bottom: 22px;
+  }
+
+  .search-products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 18px;
+    row-gap: 30px;
+  }
+
+  .search-initial-state,
+  .search-empty-state,
+  .search-loading {
+    min-height: 280px;
+  }
+
+  .search-initial-state h2,
+  .search-empty-state h2 {
+    font-size: 37px;
+  }
+
+  .search-initial-state p,
+  .search-empty-state p {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+}
+
+/* =========================================
+   SEARCH — SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .search-page {
+    padding: 48px 5% 60px;
+  }
+
+  .search-eyebrow {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .search-header h1 {
+    font-size: 40px;
+    line-height: 1.1;
+  }
+
+  .search-header p {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+
+  .search-input-wrapper {
+    margin-top: 27px;
+    padding: 0 8px;
+    gap: 10px;
+  }
+
+  .search-icon {
+    font-size: 22px;
+  }
+
+  .search-input-wrapper input {
+    padding: 14px 0;
+    font-size: 11px;
+  }
+
+  .search-input-wrapper input::placeholder {
+    font-size: 10px;
+  }
+
+  .search-clear-button {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .search-results {
+    margin-top: 40px;
+  }
+
+  .search-results-heading {
+    gap: 10px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+  }
+
+  .search-results-heading > span {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+
+  .search-results-heading p {
+    font-size: 9px;
+  }
+
+  .search-products-grid {
+    column-gap: 12px;
+    row-gap: 25px;
+  }
+
+  .search-initial-state,
+  .search-empty-state,
+  .search-loading {
+    min-height: 250px;
+    padding: 25px 12px;
+  }
+
+  .search-initial-state > span,
+  .search-empty-state > span {
+    font-size: 31px;
+  }
+
+  .search-initial-state h2,
+  .search-empty-state h2 {
+    font-size: 33px;
+  }
+
+  .search-initial-state p,
+  .search-empty-state p {
+    font-size: 10px;
+  }
+}
+
+/* =========================================
+   SEARCH — EXTRA SMALL DEVICES
+========================================= */
+
+@media (max-width: 360px) {
+  .search-page {
+    padding: 40px 4% 50px;
+  }
+
+  .search-header h1 {
+    font-size: 35px;
+  }
+
+  .search-header p {
+    font-size: 10px;
+  }
+
+  .search-products-grid {
+    column-gap: 9px;
+    row-gap: 22px;
+  }
+
+  .search-results-heading > span {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .search-results-heading p {
+    font-size: 8px;
+  }
+
+  .search-initial-state h2,
+  .search-empty-state h2 {
+    font-size: 29px;
+  }
+}

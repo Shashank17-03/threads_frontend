@@ -1,0 +1,313 @@
+/* ==========================================
+   404 PAGE
+========================================== */
+
+.not-found-page {
+  min-height: 78vh;
+  background-color: #f5f0e8;
+  color: #29251f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 100px 24px 80px;
+  text-align: center;
+}
+
+.not-found-content {
+  width: 100%;
+  max-width: 680px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Eyebrow */
+
+.not-found-eyebrow {
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #8b7964;
+  margin-bottom: 12px;
+}
+
+/* 404 Typography */
+
+.not-found-number {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(130px, 20vw, 220px);
+  font-weight: 400;
+  line-height: 0.9;
+  letter-spacing: -8px;
+  color: #c5ad91;
+  margin: 0;
+}
+
+.not-found-divider {
+  width: 45px;
+  height: 1px;
+  background-color: #9b856b;
+  margin: 35px 0 28px;
+}
+
+/* Description */
+
+.not-found-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0 0 14px;
+  color: #29251f;
+}
+
+.not-found-description {
+  max-width: 420px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.9;
+  color: #756b60;
+  margin: 0;
+}
+
+/* Actions */
+
+.not-found-actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: 38px;
+}
+
+.not-found-home-button {
+  min-height: 48px;
+  padding: 0 24px;
+  background-color: #29251f;
+  color: #f5f0e8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.not-found-home-button:hover {
+  background-color: #4b311a;
+}
+
+.not-found-home-button span {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+}
+
+.not-found-home-button:hover span {
+  transform: translateX(4px);
+}
+
+.not-found-shop-link {
+  font-family: "DM Sans", sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1.3px;
+  color: #29251f;
+  text-decoration: none;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.not-found-shop-link::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: #9b856b;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 0.3s ease;
+}
+
+.not-found-shop-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Bottom Text */
+
+.not-found-bottom-text {
+  position: absolute;
+  bottom: 25px;
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  color: #a19483;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .not-found-page {
+    min-height: 75vh;
+    padding: 80px 20px 90px;
+  }
+
+  .not-found-number {
+    letter-spacing: -5px;
+  }
+
+  .not-found-divider {
+    margin: 28px 0 22px;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 30px;
+  }
+
+  .not-found-home-button {
+    width: 210px;
+  }
+
+  .not-found-bottom-text {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+    bottom: 20px;
+  }
+}
+
+/* ==========================================
+   RESPONSIVE — 404 PAGE
+========================================== */
+
+/* Tablets */
+@media (max-width: 1024px) {
+  .not-found-page {
+    min-height: 75vh;
+    padding: 90px 30px 85px;
+  }
+
+  .not-found-content {
+    max-width: 620px;
+  }
+
+  .not-found-number {
+    font-size: clamp(130px, 19vw, 190px);
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .not-found-page {
+    min-height: 75vh;
+    padding: 80px 20px 90px;
+  }
+
+  .not-found-content {
+    max-width: 100%;
+  }
+
+  .not-found-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2.5px;
+  }
+
+  .not-found-number {
+    font-size: clamp(115px, 28vw, 160px);
+    letter-spacing: -5px;
+  }
+
+  .not-found-divider {
+    margin: 28px 0 22px;
+  }
+
+  .not-found-title {
+    font-size: clamp(26px, 7vw, 32px);
+  }
+
+  .not-found-description {
+    max-width: 360px;
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .not-found-actions {
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 30px;
+  }
+
+  .not-found-home-button {
+    width: 210px;
+  }
+
+  .not-found-bottom-text {
+    width: 100%;
+    padding: 0 12px;
+    font-size: 8px;
+    letter-spacing: 1.3px;
+    bottom: 20px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+  .not-found-page {
+    min-height: 72vh;
+    padding: 70px 16px 85px;
+  }
+
+  .not-found-number {
+    font-size: 112px;
+    letter-spacing: -4px;
+  }
+
+  .not-found-title {
+    font-size: 26px;
+  }
+
+  .not-found-description {
+    font-size: 11px;
+  }
+
+  .not-found-home-button {
+    min-height: 46px;
+    width: 200px;
+  }
+
+  .not-found-bottom-text {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+}
+
+/* Extra Small Devices */
+@media (max-width: 350px) {
+  .not-found-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .not-found-number {
+    font-size: 100px;
+  }
+
+  .not-found-title {
+    font-size: 24px;
+  }
+
+  .not-found-divider {
+    margin: 24px 0 18px;
+  }
+}
