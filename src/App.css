@@ -40,3 +40,30 @@
     rgba(35, 29, 23, 0.06) 100%
   );
 }
+
+/* =========================================
+   RESPONSIVE HERO IMAGE POSITION
+========================================= */
+
+/* Tablets */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-banner-wrapper {
+    background-position: 65% center;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero-banner-wrapper {
+    background-position: 85% center;
+  }
+}
+/* =========================================
+   iPad Pro 13-inch — Hero Image
+========================================= */
+
+@media (min-width: 1025px) and (max-width: 1366px) {
+  .hero-banner-wrapper {
+    background-position: 80% center;
+  }
+}
