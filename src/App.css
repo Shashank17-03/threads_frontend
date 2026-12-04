@@ -25,7 +25,7 @@
   background-repeat: no-repeat;
 }
 
-/* Subtle cinematic overlay */
+/* Consistent brighter cinematic overlay — All Devices */
 .hero-banner-wrapper::before {
   content: "";
   position: absolute;
@@ -35,8 +35,8 @@
 
   background: linear-gradient(
     90deg,
-    rgba(35, 29, 23, 0.12) 0%,
-    rgba(35, 29, 23, 0.06) 45%,
+    rgba(35, 29, 23, 0.04) 0%,
+    rgba(35, 29, 23, 0.02) 45%,
     rgba(35, 29, 23, 0) 100%
   );
 }
@@ -58,6 +58,7 @@
     background-position: 85% center;
   }
 }
+
 /* =========================================
    iPad Pro 13-inch — Hero Image
 ========================================= */

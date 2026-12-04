@@ -6,7 +6,7 @@ function HeroSection() {
       <div className="hero-overlay"></div>
 
       <div className="hero-content">
-        <p className="hero-subtitle">THREADS &nbsp; / &nbsp; EST. 2025</p>
+        <p className="hero-subtitle">THREADS &nbsp; / &nbsp; EST. 2027</p>
 
         <h1>
           An Art of Dressing
