@@ -96,9 +96,15 @@ function HomePage() {
         <HeroSection />
       </div>
 
-      <CategorySection />
-      <BrandStory />
+      {/* Featured Collection */}
       <BestSellers />
+
+      {/* Our Story */}
+      <BrandStory />
+
+      {/* Our Collections */}
+      <CategorySection />
+
       <Testimonials />
       <Footer />
     </main>
