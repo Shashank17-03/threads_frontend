@@ -4,7 +4,7 @@ A premium men's fashion e-commerce storefront built with **React** and **Vite**.
 
 ## Live Application
 
-**Live Website:** [THREADS — Men's Fashion](https://threads-frontend.vercel.app/)
+**Live Website:** [THREADS — Men's Fashion](https://threads-frontend-one.vercel.app/)
 
 ## Overview
 
