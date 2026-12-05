@@ -2,6 +2,10 @@
 
 A premium men's fashion e-commerce storefront built with **React** and **Vite**. THREADS provides customers with a seamless shopping experience and administrators with tools to manage products, orders, customers, and inventory.
 
+## Live Application
+
+**Live Website:** [THREADS — Men's Fashion](https://threads-frontend.vercel.app/)
+
 ## Overview
 
 The THREADS frontend is the customer-facing storefront and administrative dashboard for the THREADS e-commerce platform.
@@ -35,6 +39,110 @@ It communicates with the Spring Boot backend through REST APIs to support authen
 - Order management and status updates
 - Order and inventory monitoring
 
+## Project Screenshots
+
+The following screenshots demonstrate the customer shopping experience and administrative features of THREADS.
+
+### Customer Storefront
+
+#### 01. Homepage
+
+![THREADS Homepage](screenshots/homepage.png)
+
+#### 02. Categories
+
+![Categories](screenshots/categories.png)
+
+#### 03. Collections
+
+![Collections](screenshots/collections.png)
+
+#### 04. Product Search
+
+![Product Search](screenshots/productsearching.png)
+
+#### 05. Find Your Fit
+
+![Find Your Fit](screenshots/find_your_fit.png)
+
+#### 06. Shopping Cart
+
+![Shopping Cart](screenshots/cart.png)
+
+#### 07. Checkout
+
+![Checkout](screenshots/checkout.png)
+
+### Order Placement and Payments
+
+#### 08. Cash on Delivery Order Confirmation
+
+![COD Order Confirmation](screenshots/orderconfirmationCOD.png)
+
+#### 09. Cashfree Payment
+
+![Cashfree Payment](screenshots/cashfree_payment.png)
+
+#### 10. Cashfree Card Payment
+
+![Cashfree Card Payment](screenshots/cashfree_cardpayment.png)
+
+#### 11. Cashfree Payment Success
+
+![Cashfree Payment Success](screenshots/cashfree_payment_success.png)
+
+#### 12. Online Order Confirmation
+
+![Online Order Confirmation](screenshots/orderconfirmationcashfree.png)
+
+### Customer Account
+
+#### 13. Customer Login
+
+![Customer Login](screenshots/customer_login.png)
+
+#### 14. Customer Registration
+
+![Customer Registration](screenshots/customer_createaccount.png)
+
+#### 15. Customer Profile
+
+![Customer Profile](screenshots/customer_profile.png)
+
+#### 16. Customer Order Confirmation
+
+![Customer Order Confirmation](screenshots/customer_order_confirming.png)
+
+#### 17. Order Delivered
+
+![Order Delivered](screenshots/order_delivered.png)
+
+### Admin Dashboard
+
+#### 18. Admin Login
+
+![Admin Login](screenshots/admin_login.png)
+
+#### 19. Admin Dashboard
+
+![Admin Dashboard](screenshots/admin_dashboard.png)
+
+#### 20. Product Management
+
+![Admin Product Management](screenshots/admin_products.png)
+
+#### 21. Order Management
+
+![Admin Order Management](screenshots/admin_orders.png)
+
+#### 22. Order Processing
+
+![Admin Order Processing](screenshots/admin_orderconfirming.png)
+
+#### 23. Customer Management
+
+![Admin Customer Management](screenshots/admin_customers.png)
+
 ## Technology Stack
 
 | Technology   | Purpose                           |
@@ -53,6 +161,7 @@ It communicates with the Spring Boot backend through REST APIs to support authen
 ```text
 threads-frontend/
 ├── public/
+├── screenshots/
 ├── src/
 │   ├── assets/
 │   ├── components/
@@ -89,7 +198,7 @@ git clone https://github.com/Shashank17-03/threads_frontend.git
 2. Navigate into the project:
 
 ```bash
-cd threads-frontend
+cd threads_frontend
 ```
 
 3. Install dependencies:
@@ -135,33 +244,35 @@ The backend provides APIs for:
 - Inventory
 - Admin operations
 
-The backend must be running and correctly configured for API-dependent functionality to work.
+**Backend Repository:** [THREADS Backend](https://github.com/Shashank17-03/threads_backend)
 
 ## Deployment
 
-The frontend is planned for deployment using **Vercel**.
+The frontend is deployed using **Vercel**.
 
-Production deployment requires:
+Production deployment uses:
 
-- A deployed THREADS backend API
-- Correct production API configuration
-- Appropriate backend CORS configuration
-- Production payment configuration where applicable
+- Vercel for frontend hosting
+- Render for Spring Boot backend hosting
+- TiDB Cloud for the production MySQL-compatible database
+
+The production frontend communicates with the deployed backend API.
 
 ## Security
 
 - Environment files containing secrets must not be committed.
 - API credentials and private configuration must remain outside the source repository.
-- Production API configuration must use the deployed backend.
+- Production API configuration uses the deployed backend.
 - Authentication tokens are handled by the frontend application.
-
-## Related Repository
-
-**THREADS Backend:** Spring Boot REST API responsible for business logic, database operations, authentication, payments, and inventory management.
+- Payment processing is integrated through Cashfree.
 
 ## Project Information
 
 **Project:** THREADS — Men's Fashion E-commerce Platform  
 **Frontend:** React + Vite  
 **Backend:** Spring Boot  
+**Database:** TiDB Cloud  
+**Frontend Hosting:** Vercel  
+**Backend Hosting:** Render  
+**Payment Gateway:** Cashfree  
 **Contact:** official.threads.store@gmail.com
