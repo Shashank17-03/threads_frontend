@@ -143,6 +143,22 @@ The following screenshots demonstrate the customer shopping experience and admin
 
 ![Admin Customer Management](screenshots/admin_customers.png)
 
+### Email Notifications
+
+THREADS also provides transactional email notifications to keep customers informed throughout their shopping journey.
+
+#### 18. Welcome Email
+
+![Welcome Email](screenshots/email_welcome.png)
+
+#### 19. Order Confirmation Email
+
+![Order Confirmation Email](screenshots/email_order_confirmation.png)
+
+#### 20. Order Delivered Email
+
+![Order Delivered Email](screenshots/email_order_delivered.png)
+
 ## Technology Stack
 
 | Technology   | Purpose                           |
