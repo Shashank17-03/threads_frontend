@@ -244,12 +244,13 @@ function PaymentReturn() {
           </div>
         )}
 
+        {/* Shop More after successful payment; retain account link otherwise. */}
         <button
           type="button"
           className="payment-return-secondary-button"
-          onClick={() => navigate("/account")}
+          onClick={() => navigate(isPaid ? "/#collections" : "/account")}
         >
-          GO TO MY ACCOUNT
+          {isPaid ? "SHOP MORE" : "GO TO MY ACCOUNT"}
         </button>
       </section>
     </main>
