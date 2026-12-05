@@ -147,15 +147,15 @@ The following screenshots demonstrate the customer shopping experience and admin
 
 THREADS also provides transactional email notifications to keep customers informed throughout their shopping journey.
 
-#### 1. Welcome Email
+#### 24. Welcome Email
 
 ![Welcome Email](screenshots/email_welcome.png)
 
-#### 2. Order Confirmation Email
+#### 25. Order Confirmation Email
 
 ![Order Confirmation Email](screenshots/email_order_confirmation.png)
 
-#### 3. Order Delivered Email
+#### 26. Order Delivered Email
 
 ![Order Delivered Email](screenshots/email_order_delivered.png)
 
